@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NiPromo • Marketplace (Redesign Concept 1)</title>
+  <meta name="description" content="Marketplace за ваучери и преживявания — концепция 1." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Към съдържанието</a>
+
+  <!-- Top trust bar -->
+  <div class="trustbar">
+    <div class="container trustbar__inner">
+      <div class="trustbar__item">🚚 Безплатна доставка над <b>80 лв.</b></div>
+      <div class="trustbar__dot">•</div>
+      <div class="trustbar__item">💳 Плащане с карта</div>
+      <div class="trustbar__dot">•</div>
+      <div class="trustbar__item">🛡️ Лесно връщане</div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#">
+        <span class="brand__mark">ni</span><span class="brand__name">promo</span>
+      </a>
+
+      <nav class="nav" aria-label="Основна навигация">
+        <a href="#categories">Категории</a>
+        <a href="#top">Топ</a>
+        <a href="#how">Как работи</a>
+        <a href="#reviews">Отзиви</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="iconbtn" id="openSearch" aria-label="Търсене">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Zm6.11-1.39 4.14 4.14-1.41 1.41-4.14-4.14A9.5 9.5 0 1 1 20 10.5c0 2.23-.77 4.28-2.06 5.89Z"/></svg>
+        </button>
+        <button class="iconbtn" aria-label="Любими">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.35-9.33-8.3C.4 8.62 2.3 5 6.05 5c1.77 0 3.2.8 3.95 1.83C10.75 5.8 12.18 5 13.95 5 17.7 5 19.6 8.62 21.33 12.7 19 16.65 12 21 12 21Z"/></svg>
+        </button>
+        <button class="iconbtn" aria-label="Количка">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM6.2 6l.44 2H20a1 1 0 0 1 .97 1.25l-1.5 6A2 2 0 0 1 17.52 17H8.3a2 2 0 0 1-1.96-1.6L4.24 4H2V2h3a1 1 0 0 1 .98.8L6.2 6Z"/></svg>
+        </button>
+        <button class="btn btn--ghost" id="openMenu">Меню</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-label="Търсене на преживявания">
+      <div class="hero__bg" role="img" aria-label="Фон за преживявания"></div>
+      <div class="container hero__content">
+        <h1>Подарък, който се помни!</h1>
+        <p class="lead">Избери ваучер за преживяване за секунди — по повод, град или настроение.</p>
+
+        <form class="search" id="heroSearch" autocomplete="off">
+          <label class="sr-only" for="q">Търси</label>
+          <input id="q" name="q" type="search" placeholder="Търси по повод, град или тип преживяване" />
+          <button class="btn btn--primary" type="submit">Търси</button>
+        </form>
+
+        <div class="chips" role="list" aria-label="Бързи филтри">
+          <button class="chip" type="button" data-chip="За нея">За нея</button>
+          <button class="chip" type="button" data-chip="За него">За него</button>
+          <button class="chip" type="button" data-chip="Двойки">Двойки</button>
+          <button class="chip" type="button" data-chip="Екстремно">Екстремно</button>
+          <button class="chip" type="button" data-chip="Уелнес">Уелнес</button>
+          <button class="chip" type="button" data-chip="Пътуване">Пътуване</button>
+        </div>
+
+        <div class="hero__note">
+          <span class="badge">✨ Ново</span>
+          <span>Електронен ваучер веднага • Валидност до 12 месеца</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section__head">
+          <h2>Открий незабравими преживявания</h2>
+          <p>Категории, които се продават сами. Натискаш — и готово.</p>
+        </div>
+
+        <div class="grid grid--cats">
+          <a class="card card--cat" href="#" style="--img:url('assets/cat-romantika.jpg')">
+            <div class="card__overlay">
+              <h3>Романтика</h3>
+              <div class="meta"><span>от <b>59 лв.</b></span><span>24 оферти</span></div>
+            </div>
+          </a>
+          <a class="card card--cat" href="#" style="--img:url('assets/cat-extreme.jpg')">
+            <div class="card__overlay">
+              <h3>Екстремни</h3>
+              <div class="meta"><span>от <b>79 лв.</b></span><span>18 оферти</span></div>
+            </div>
+          </a>
+          <a class="card card--cat" href="#" style="--img:url('assets/cat-spa.jpg')">
+            <div class="card__overlay">
+              <h3>СПА и Релакс</h3>
+              <div class="meta"><span>от <b>45 лв.</b></span><span>30 оферти</span></div>
+            </div>
+          </a>
+          <a class="card card--cat" href="#" style="--img:url('assets/cat-kulinarni.jpg')">
+            <div class="card__overlay">
+              <h3>Кулинарни</h3>
+              <div class="meta"><span>от <b>39 лв.</b></span><span>22 оферти</span></div>
+            </div>
+          </a>
+          <a class="card card--cat card--wide" href="#" style="--img:url('assets/cat-putuvania.jpg')">
+            <div class="card__overlay">
+              <h3>Пътувания</h3>
+              <div class="meta"><span>от <b>99 лв.</b></span><span>27 оферти</span></div>
+            </div>
+          </a>
+          <a class="card card--cat" href="#" style="--img:url('assets/cat-zabavania.jpg')">
+            <div class="card__overlay">
+              <h3>Забавления</h3>
+              <div class="meta"><span>от <b>29 лв.</b></span><span>31 оферти</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top offers -->
+    <section class="section section--alt" id="top">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <h2>Топ предложения тази седмица</h2>
+            <p>Подредени за продажба: ясни карти, видима цена, лесен избор.</p>
+          </div>
+          <a class="btn btn--ghost" href="#">Виж всички</a>
+        </div>
+
+        <div class="grid grid--offers">
+          <article class="card card--offer">
+            <div class="card__img" style="--img:url('assets/offer-paragliding.jpg')"></div>
+            <div class="card__body">
+              <h3>Урок по парапланеризъм</h3>
+              <p class="muted">София • 12 месеца валидност</p>
+              <div class="priceRow">
+                <div class="price"><span>от</span> <b>120</b> <span>лв.</span></div>
+                <button class="btn btn--primary btn--sm">Купи ваучер</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--offer">
+            <div class="card__img" style="--img:url('assets/offer-spa.jpg')"></div>
+            <div class="card__body">
+              <h3>СПА ритуал за двама</h3>
+              <p class="muted">Пловдив • 6 месеца валидност</p>
+              <div class="priceRow">
+                <div class="price"><span>от</span> <b>89</b> <span>лв.</span></div>
+                <button class="btn btn--primary btn--sm">Купи ваучер</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--offer">
+            <div class="card__img" style="--img:url('assets/offer-wine.jpg')"></div>
+            <div class="card__body">
+              <h3>Вечеря и вино</h3>
+              <p class="muted">Варна • 12 месеца валидност</p>
+              <div class="priceRow">
+                <div class="price"><span>от</span> <b>68</b> <span>лв.</span></div>
+                <button class="btn btn--primary btn--sm">Купи ваучер</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--offer">
+            <div class="card__img" style="--img:url('assets/offer-trip.jpg')"></div>
+            <div class="card__body">
+              <h3>Уикенд бягство</h3>
+              <p class="muted">Банско • 12 месеца валидност</p>
+              <div class="priceRow">
+                <div class="price"><span>от</span> <b>149</b> <span>лв.</span></div>
+                <button class="btn btn--primary btn--sm">Купи ваучер</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section__head">
+          <h2>Как работи</h2>
+          <p>3 стъпки и приключваме — без хаос, без “пиши ми на лично”.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step card">
+            <div class="step__icon">①</div>
+            <h3>Избираш</h3>
+            <p>Търсиш по повод, град или категория. Филтри — с един клик.</p>
+          </div>
+          <div class="step card">
+            <div class="step__icon">②</div>
+            <h3>Персонализираш</h3>
+            <p>Добавяш послание, получател и формат — дигитален или печат.</p>
+          </div>
+          <div class="step card">
+            <div class="step__icon">③</div>
+            <h3>Подаряваш</h3>
+            <p>Ваучерът идва веднага. Ти печелиш точки. Получателят — усмивка.</p>
+          </div>
+        </div>
+
+        <div class="cta card ctaCard">
+          <div>
+            <h3>Готова ли си да “спасиш” подаръка за 2 минути?</h3>
+            <p class="muted">Намери преживяване и го купи като ваучер — без излишни обяснения.</p>
+          </div>
+          <a class="btn btn--primary" href="#categories">Избери категория</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners + Reviews -->
+    <section class="section section--alt" id="reviews">
+      <div class="container">
+        <div class="grid grid--two">
+          <div>
+            <div class="section__head">
+              <h2>Партньори</h2>
+              <p>Лого-лента за доверие (тук ще сложим истинските).</p>
+            </div>
+            <div class="logos card">
+              <div class="logo">Extreme Sport</div>
+              <div class="logo">The Beauty Room</div>
+              <div class="logo">DJ Events</div>
+              <div class="logo">Travel&Go</div>
+              <div class="logo">Wine House</div>
+              <div class="logo">Kids Fun</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="section__head">
+              <h2>Отзиви</h2>
+              <p>Снимка + кратко мнение = конверсия.</p>
+            </div>
+            <div class="reviews">
+              <figure class="review card">
+                <blockquote>“Поръчах ваучер за СПА и го получих веднага. Спаси ме за рождения ден!”</blockquote>
+                <figcaption>— Мария, София</figcaption>
+              </figure>
+              <figure class="review card">
+                <blockquote>“Търсенето по повод е топ. Намерих подарък за 2 минути и изглежда супер.”</blockquote>
+                <figcaption>— Николай, Пловдив</figcaption>
+              </figure>
+              <figure class="review card">
+                <blockquote>“Много по-приятно от скучните ‘пари в плик’. 10/10.”</blockquote>
+                <figcaption>— Деси, Варна</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <div class="brand brand--footer">
+            <span class="brand__mark">ni</span><span class="brand__name">promo</span>
+          </div>
+          <p class="muted">Demo redesign (Concept 1). Заменяш placeholder снимките с реални и си готова за продажби.</p>
+        </div>
+        <div>
+          <h4>Инфо</h4>
+          <a href="#">Условия</a>
+          <a href="#">ЧЗВ</a>
+          <a href="#">Контакти</a>
+        </div>
+        <div>
+          <h4>Категории</h4>
+          <a href="#categories">Романтика</a>
+          <a href="#categories">Екстремни</a>
+          <a href="#categories">СПА</a>
+        </div>
+        <div>
+          <h4>Newsletter</h4>
+          <form class="newsletter" id="newsletterForm">
+            <input type="email" placeholder="Имейл" required />
+            <button class="btn btn--primary btn--sm" type="submit">Запиши ме</button>
+          </form>
+          <small class="muted">Без спам. Само оферти.</small>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <small class="muted">© <span id="year"></span> NiPromo • Concept UI by Pixel</small>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__backdrop" data-close></div>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Меню">
+      <div class="drawer__head">
+        <div class="brand"><span class="brand__mark">ni</span><span class="brand__name">promo</span></div>
+        <button class="iconbtn" data-close aria-label="Затвори">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7 4.3 4.3l6.3 6.3 6.3-6.3 1.4 1.4Z"/></svg>
+        </button>
+      </div>
+      <nav class="drawer__nav">
+        <a href="#categories" data-close>Категории</a>
+        <a href="#top" data-close>Топ</a>
+        <a href="#how" data-close>Как работи</a>
+        <a href="#reviews" data-close>Отзиви</a>
+      </nav>
+      <div class="drawer__cta">
+        <button class="btn btn--primary" data-close onclick="document.querySelector('#q').focus()">Търси подарък</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
